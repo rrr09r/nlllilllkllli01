@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 <meta name="color-scheme" content="light">
 <link rel="icon" href="data:,">
-<title>日本职场新人手机</title>
+<title>nlllilllkllli01</title>
 <style>
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;-webkit-touch-callout:none}
 html,body{margin:0;padding:0;background:#e6e6e6;height:100%;overflow:hidden;overscroll-behavior:none;touch-action:none}
@@ -1294,6 +1294,7 @@ body.show-zh .ja{display:none!important}
 .call-subs{margin-bottom:4.5cqw;min-height:5.1cqw;width:100%;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;pointer-events:none}
 .call-subs .cs-zh{max-width:100%;text-align:center;opacity:0;transform:translateY(1.2cqw);transition:opacity .3s ease,transform .3s ease;font-size:3.5cqw;line-height:1.45;color:rgba(255,255,255,.78);text-shadow:0 .3cqw 1.6cqw rgba(0,0,0,.45)}
 .call-subs.on .cs-zh{opacity:1;transform:none}
+.call-subs.on .cs-zh{pointer-events:auto;cursor:pointer;padding:2cqw 4cqw;margin:-2cqw -4cqw}
 .call-subs.oo .cs-zh{font-size:2.9cqw;color:rgba(255,255,255,.55)}
 .call-spacer{flex:1}
 .call-quick{display:flex;gap:16cqw;margin-bottom:11cqw}
@@ -11090,11 +11091,25 @@ function passcodeClick(isDelete){
   });
  }
 }
+var callSubLang="zh",callSubLine=null;
 function setCallSubs(line){
  var box=$("#callSubs");if(!box)return;
- if(line){$("#callSubZh").textContent=line.zh;box.classList.add("on");box.classList.toggle("oo",line.who==="oo")}
+ callSubLine=line;
+ if(line){$("#callSubZh").textContent=(callSubLang==="ko"&&line.ko)?line.ko:line.zh;box.classList.add("on");box.classList.toggle("oo",line.who==="oo")}
  else box.classList.remove("on","oo");
 }
+/* final (Haru) call subtitles: tap the subtitle once to switch it to
+   Korean, tap again for Chinese; the choice carries to later lines */
+(function(){
+ var el=$("#callSubZh");if(!el)return;
+ el.addEventListener("click",function(e){
+  if(!callSubLine||!callSubLine.ko)return;
+  var box=$("#callSubs");if(!box||!box.classList.contains("on"))return;
+  e.preventDefault();e.stopPropagation();
+  callSubLang=callSubLang==="ko"?"zh":"ko";
+  setCallSubs(callSubLine);
+ });
+})();
 function stopCallLines(){
  callSeqToken++;
  callSeqTimers.forEach(clearTimeout);callSeqTimers=[];
@@ -11135,31 +11150,31 @@ function playCallLines(){
    unchanged from before. */
 var HARU_CALL_SRC="assets/call-haru-original.m4a";
 var CALL_LINES_HARU=[
- {t:0.2,zh:"喂？啊...你好"},
- {t:3.4,zh:"请问一下你是那位捡到我手机的人吗？"},
- {t:6.9,who:"oo",zh:"嗯…是的"},
- {t:8.7,zh:"现在在什么地方啊？"},
- {t:13.0,zh:"......请问一下现在方便吗？"},
- {t:15.8,zh:"我可以来找你拿吗？"},
- {t:18.1,who:"oo",zh:"好，我离涉谷站不远"},
- {t:19.7,zh:"等一下...这个声音...ㅇㅇ？"},
- {t:21.7,who:"oo",zh:"嗯"},
- {t:22.5,zh:"这样啊...原来是你捡到了"},
- {t:26.6,who:"oo",zh:"啊？怎么了？"},
- {t:29.4,zh:"啊...没什么...就是觉得不知道为什么，感觉还挺好的"},
- {t:37.2,zh:"谢谢，真的帮大忙了"},
- {t:40.2,who:"oo",zh:"没关系啦"},
- {t:41.8,zh:"你走远了吗？我过去找你？"},
- {t:45.6,who:"oo",zh:"涉谷站等你"},
- {t:49.9,zh:"一会儿你还有时间吗？"},
- {t:53.7,who:"oo",zh:"一会儿没什么事情了"},
- {t:55.6,zh:"说完明年见还能再见到你，感觉挺好的"},
- {t:62.4,zh:"虽然是因为手机...但其实还有话想要对ㅇㅇ说......"},
- {t:68.0,who:"oo",zh:"嗯？什么？"},
- {t:68.8,zh:"不想在电话里说，想当面告诉你"},
- {t:71.6,who:"oo",zh:"嗯......好"},
- {t:72.5,zh:"我到了再联系你"},
- {t:76.2,zh:"那待会儿见..."}
+ {t:0.2,zh:"喂？啊...你好",ko:"여보세요? 아... 안녕하세요"},
+ {t:3.4,zh:"请问一下你是那位捡到我手机的人吗？",ko:"혹시 제 휴대폰 주우신 분이세요?"},
+ {t:6.9,who:"oo",zh:"嗯…是的",ko:"네… 맞아요"},
+ {t:8.7,zh:"现在在什么地方啊？",ko:"지금 어디에 계세요?"},
+ {t:13.0,zh:"......请问一下现在方便吗？",ko:"......혹시 지금 괜찮으세요?"},
+ {t:15.8,zh:"我可以来找你拿吗？",ko:"제가 가지러 가도 될까요?"},
+ {t:18.1,who:"oo",zh:"好，我离涉谷站不远",ko:"좋아요, 시부야역에서 멀지 않아요"},
+ {t:19.7,zh:"等一下...这个声音...ㅇㅇ？",ko:"잠깐만... 이 목소리... ㅇㅇ?"},
+ {t:21.7,who:"oo",zh:"嗯",ko:"응"},
+ {t:22.5,zh:"这样啊...原来是你捡到了",ko:"그렇구나... ㅇㅇ가 주운 거였네"},
+ {t:26.6,who:"oo",zh:"啊？怎么了？",ko:"어? 왜요?"},
+ {t:29.4,zh:"啊...没什么...就是觉得不知道为什么，感觉还挺好的",ko:"아... 아니에요... 그냥 왠지 모르겠지만, 기분이 꽤 좋네요"},
+ {t:37.2,zh:"谢谢，真的帮大忙了",ko:"고마워요, 정말 큰 도움이 됐어요"},
+ {t:40.2,who:"oo",zh:"没关系啦",ko:"괜찮아요"},
+ {t:41.8,zh:"你走远了吗？我过去找你？",ko:"멀리 가셨어요? 제가 그쪽으로 갈까요?"},
+ {t:45.6,who:"oo",zh:"涉谷站等你",ko:"시부야역에서 기다릴게요"},
+ {t:49.9,zh:"一会儿你还有时间吗？",ko:"이따가 시간 있어요?"},
+ {t:53.7,who:"oo",zh:"一会儿没什么事情了",ko:"이따가는 별일 없어요"},
+ {t:55.6,zh:"说完明年见还能再见到你，感觉挺好的",ko:"내년에 보자고 했는데 또 볼 수 있어서, 기분이 좋네요"},
+ {t:62.4,zh:"虽然是因为手机...但其实还有话想要对ㅇㅇ说......",ko:"휴대폰 때문이긴 하지만... 사실 ㅇㅇ한테 하고 싶은 말이 있어요......"},
+ {t:68.0,who:"oo",zh:"嗯？什么？",ko:"응? 뭐예요?"},
+ {t:68.8,zh:"不想在电话里说，想当面告诉你",ko:"전화로는 말하고 싶지 않아요, 직접 만나서 말하고 싶어요"},
+ {t:71.6,who:"oo",zh:"嗯......好",ko:"응...... 좋아요"},
+ {t:72.5,zh:"我到了再联系你",ko:"도착하면 연락할게요"},
+ {t:76.2,zh:"那待会儿见...",ko:"그럼 이따가 봐요..."}
 ];
 var haruCallAudio=null;
 function haruCallPreload(){
