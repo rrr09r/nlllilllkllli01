@@ -2120,7 +2120,7 @@ body.show-zh .ja{display:none!important}
 .vm-textbtn svg{width:5.8cqw;height:5.8cqw}
 .vm-textbtn.on{color:#007aff}
 .vm-text{display:none;margin-top:4.2cqw;background:#f9f9fb;border-radius:4cqw;padding:4.4cqw 4.8cqw;cursor:pointer}
-.vm-text.open{display:block}
+.vm-item.open .vm-text.open{display:block}
 .vm-lang{font-size:3.4cqw;color:#8e8e93;text-align:right;margin-bottom:2cqw}
 .vm-line{display:block;font-size:4.7cqw;line-height:1.65;color:#111;padding:.8cqw 0}
 .vm-player{display:none;padding-top:6.4cqw}
@@ -9134,7 +9134,7 @@ var IG_FEED=[
  {"u": "rockstargames", "imgs": ["assets/ig-post-rockstargames-1.webp"], "likes": "285,710", "cap": "Rockstar Propaganda email newsletter subscribers can get the White Festive Reindeer Hat in GTA Online by logging in and playing, now through Dec 31 (delivered within 72 hours of logging in). Not on the list? Sign up now at rockstargames.com/account/communications", "cmts": "4,140", "date": "12月18日"},
  {"u": "markezine_official", "imgs": ["assets/ig-post-markezine_official-1.webp"], "likes": "12", "cap": "クロス・マーケティンググループのグループ会社であるエクスクリエは、TikTok利用者の購買行動と情報収集に関するWebアンケート「SNSにおける購買行動～TikTok編～に関するアンケート（2025年…\n#TikTok #購買行動 #エクスクリエ #翔泳社 #MarkeZine #マーケジン #マーケティング", "cmts": "0", "date": "2025年10月14日"}];
 var IG_OWN_LIKES=[428,517,664,812,936];
-var IG_OWN_IMGS=["assets/ig-own-friedrice.webp","assets/ig-own-0608.webp","assets/ig-own-sunset.webp","assets/photo-dog.webp","assets/ig-own-bus.webp"];
+var IG_OWN_IMGS=["assets/ig-own-0403.webp","assets/ig-own-friedrice.webp","assets/ig-own-sunset.webp","assets/photo-dog.webp","assets/ig-own-bus.webp"];
 var IG_OWN_CMTS=[
  [["yuma_0909","社会人デビューおめでとう！スーツ姿見たい笑","4月3日","24"],["misora_xx","慣れるまで大変だと思うけど無理しないでね","4月3日","18"],["asahi.sk8","初日からお疲れさま！週末スケボー行こう","4月3日","12"],["shotaro_d","なんとかなる、いい言葉だね","4月4日","9"],["jay_works","同期いい人たちだといいね","4月4日","7"]],
  [["yuma_0909","会社に慣れてきた感じする！","6月8日","21"],["misora_xx","話せる人が増えるの嬉しいよね","6月8日","16"],["asahi.sk8","今度会社の話聞かせて","6月9日","8"],["jay_works","楽しいって思えるの大事","6月9日","11"],["konon_1212","お兄ちゃん頑張ってるね","6月10日","14"]],
@@ -10721,23 +10721,6 @@ function buildNotes(){
    (stream-copied, never cut); "my boooo" sits after the third, its
    audio extracted whole from the video she named, no transcript --- */
 var VM_MEMOS=[
- {title:"🫠😭",titleZh:"🫠😭",titleKo:"🫠😭",date:"2026/12/29",src:"assets/voicememo-1.m4a",dur:6.59,
-  wave:[.12,.12,.12,.12,.45,.38,.19,.64,.8,.74,.4,.29,.13,.61,.68,.33,.25,.13,.12,.12,.12,.69,.92,.99,.99,.63,.15,.13,.33,.96,.98,.97,1,.97,.97,.94,.83,.83,.56,.16,.13,.13,.13,.69,.96,.93,.13,.13],
-  lines:[{zh:"哎对……今天……",ko:"아, 맞다… 오늘은…"},
-         {zh:"糟了！我要说什么来着……哎？？？",ko:"아, 어떡해! 뭐라고 말하려고 했더라… 어???"}]},
- {title:"無言.....😐",titleZh:"无语.....😐",titleKo:"할 말 없음.....😐",date:"2026/12/29",src:"assets/voicememo-2.m4a",dur:3.59,
-  wave:[.12,.12,.12,.12,.12,.12,.12,.24,.77,.67,.48,.24,.22,.98,.82,.61,.56,.34,.2,.13,.13,.13,.13,.12,.12,.12,.12,.12,.12,.12,.13,.25,.78,.51,.61,.37,.58,.24,1,.96,.54,.37,.29,.15,.13,.13,.12,.12],
-  lines:[{zh:"啊——好累。今天真的好累。",ko:"아—— 피곤해. 오늘 진짜 피곤해."}]},
- {title:"木曜日の報告日🫡",titleZh:"周四汇报日🫡",titleKo:"목요일 보고일🫡",date:"2026/12/29",src:"assets/voicememo-3.m4a",dur:30.02,
-  wave:[.12,.59,.86,.49,.95,.83,.72,.43,.12,.12,.63,.76,.6,.41,.52,.56,.22,.41,.6,.84,.63,.22,.24,.64,.44,.46,.19,.4,.44,.12,.46,.81,1,.34,.31,.3,.45,.35,.21,.27,.2,.12,.33,.51,.8,.64,.12,.5],
-  lines:[{zh:"那个……接下来，我来汇报一下这个月的SNS运营情况。",ko:"음…… 그럼, 이번 달 SNS 운영에 대해 보고하겠습니다."},
-         {zh:"首先，这个月的投稿数是……嗯，一共30条。",ko:"먼저, 이번 달 게시물 수는…… 음, 전부 30개입니다."},
-         {zh:"特别是短视频的反响很好。和上个月相比，播放量也……啊，播放量也增加了。",ko:"특히 짧은 동영상의 반응이 좋았습니다. 지난달과 비교해서 조회수도…… 아, 조회수도 늘고 있습니다."},
-         {zh:"那个，下个月想以20多岁的男性为目标，增加时尚和音乐相关的企划。",ko:"음, 다음 달에는 20대 남성을 타깃으로 패션과 음악 관련 기획을 늘려가고 싶습니다."},
-         {zh:"……嗯，大概这样吧。有点长啊。再来一遍。",ko:"……음, 이런 느낌인가. 좀 기네. 한 번 더 하자."}]},
- {title:"my boooo🔥🔥",titleZh:"my boooo🔥🔥",titleKo:"my boooo🔥🔥",date:"2026/12/29",src:"assets/voicememo-5.m4a",dur:59.07,
-  wave:[.17,.12,.55,.66,.41,.12,.12,.72,.56,.68,.59,.53,.46,.59,.66,.5,.75,.58,.58,.53,.42,.86,.75,.4,.6,.56,.47,.62,.37,.88,.52,.58,.41,.66,.44,.53,.91,.44,.78,.51,.56,1,.5,.62,.27,.15,.12,.12],
-  lines:[]},
  {title:"俺、何言ってるんだろう",titleZh:"我在说什么啊",titleKo:"나 뭐라고 하는 거야",date:"2026/12/27",src:"assets/voicememo-4.m4a",dur:28.9,
   wave:[.23,.74,1,.83,.63,.12,.21,.55,.61,.45,.13,.27,.12,.51,.49,.28,.53,.2,.56,.43,.12,.45,.12,.44,.47,.58,.35,.12,.61,.35,.71,.23,.32,.65,.48,.75,.85,.85,.72,.58,.33,.12,.91,.73,.84,.12,.77,.28],
   lines:[{zh:"诶，ㅇㅇ，那个，年末有什么安排吗？",ko:"어, ㅇㅇ, 그, 연말에 무슨 계획 있어?"},
@@ -10747,7 +10730,24 @@ var VM_MEMOS=[
          {zh:"想着难得有机会，要是能一起去哪里就好了。",ko:"모처럼 기회니까, 같이 어딘가 갈 수 있으면 좋겠다고 생각했어."},
          {zh:"……哈哈，感觉有点奇怪吧。突然说这个，不好意思。",ko:"……하하, 좀 이상하게 느껴지지. 갑자기 이런 말 해서 미안."},
          {zh:"……等等，说起来，我为什么这么想和 OO 一起跨年啊……",ko:"……잠깐, 그러고 보니 나 왜 이렇게 OO랑 같이 새해를 맞이하고 싶은 거야……"},
-         {zh:"算了算了算了，我在干什么，不说了。",ko:"됐어 됐어 됐어, 나 뭐 하는 거야, 말 안 할래."}]}
+         {zh:"算了算了算了，我在干什么，不说了。",ko:"됐어 됐어 됐어, 나 뭐 하는 거야, 말 안 할래."}]},
+ {title:"木曜日の報告日🫡",titleZh:"周四汇报日🫡",titleKo:"목요일 보고일🫡",date:"2026/11/19",src:"assets/voicememo-3.m4a",dur:30.02,
+  wave:[.12,.59,.86,.49,.95,.83,.72,.43,.12,.12,.63,.76,.6,.41,.52,.56,.22,.41,.6,.84,.63,.22,.24,.64,.44,.46,.19,.4,.44,.12,.46,.81,1,.34,.31,.3,.45,.35,.21,.27,.2,.12,.33,.51,.8,.64,.12,.5],
+  lines:[{zh:"那个……接下来，我来汇报一下这个月的SNS运营情况。",ko:"음…… 그럼, 이번 달 SNS 운영에 대해 보고하겠습니다."},
+         {zh:"首先，这个月的投稿数是……嗯，一共30条。",ko:"먼저, 이번 달 게시물 수는…… 음, 전부 30개입니다."},
+         {zh:"特别是短视频的反响很好。和上个月相比，播放量也……啊，播放量也增加了。",ko:"특히 짧은 동영상의 반응이 좋았습니다. 지난달과 비교해서 조회수도…… 아, 조회수도 늘고 있습니다."},
+         {zh:"那个，下个月想以20多岁的男性为目标，增加时尚和音乐相关的企划。",ko:"음, 다음 달에는 20대 남성을 타깃으로 패션과 음악 관련 기획을 늘려가고 싶습니다."},
+         {zh:"……嗯，大概这样吧。有点长啊。再来一遍。",ko:"……음, 이런 느낌인가. 좀 기네. 한 번 더 하자."}]},
+ {title:"my boooo🔥🔥",titleZh:"my boooo🔥🔥",titleKo:"my boooo🔥🔥",date:"2026/9/12",src:"assets/voicememo-5.m4a",dur:59.07,
+  wave:[.17,.12,.55,.66,.41,.12,.12,.72,.56,.68,.59,.53,.46,.59,.66,.5,.75,.58,.58,.53,.42,.86,.75,.4,.6,.56,.47,.62,.37,.88,.52,.58,.41,.66,.44,.53,.91,.44,.78,.51,.56,1,.5,.62,.27,.15,.12,.12],
+  lines:[]},
+ {title:"🫠😭",titleZh:"🫠😭",titleKo:"🫠😭",date:"2026/7/8",src:"assets/voicememo-1.m4a",dur:6.59,
+  wave:[.12,.12,.12,.12,.45,.38,.19,.64,.8,.74,.4,.29,.13,.61,.68,.33,.25,.13,.12,.12,.12,.69,.92,.99,.99,.63,.15,.13,.33,.96,.98,.97,1,.97,.97,.94,.83,.83,.56,.16,.13,.13,.13,.69,.96,.93,.13,.13],
+  lines:[{zh:"哎对……今天……",ko:"아, 맞다… 오늘은…"},
+         {zh:"糟了！我要说什么来着……哎？？？",ko:"아, 어떡해! 뭐라고 말하려고 했더라… 어???"}]},
+ {title:"無言.....😐",titleZh:"无语.....😐",titleKo:"할 말 없음.....😐",date:"2026/5/20",src:"assets/voicememo-2.m4a",dur:3.59,
+  wave:[.12,.12,.12,.12,.12,.12,.12,.24,.77,.67,.48,.24,.22,.98,.82,.61,.56,.34,.2,.13,.13,.13,.13,.12,.12,.12,.12,.12,.12,.12,.13,.25,.78,.51,.61,.37,.58,.24,1,.96,.54,.37,.29,.15,.13,.13,.12,.12],
+  lines:[{zh:"啊——好累。今天真的好累。",ko:"아—— 피곤해. 오늘 진짜 피곤해."}]}
 ];
 function vmFmt(sec){sec=Math.max(0,Math.round(sec));return Math.floor(sec/60)+":"+("0"+(sec%60)).slice(-2)}
 function vmDateShort(d){var a=d.split("/");return (+a[1])+"月"+(+a[2])+"日"}
@@ -10795,6 +10795,15 @@ function vmStop(){
  clearInterval(vmTimer);vmTimer=null;
  $$("[data-vm-play]").forEach(function(b){b.innerHTML=ic("play",true);b.setAttribute("aria-label","再生")});
 }
+function vmResetItem(el){
+ el.classList.remove("open");
+ var p=el.querySelector(".vm-text");if(p)p.classList.remove("open");
+ var b=el.querySelector("[data-vm-text]");if(b){b.classList.remove("on");b.setAttribute("aria-expanded","false")}
+}
+function vmOpenOnly(item){
+ $$(".vm-item").forEach(function(el){if(el!==item)vmResetItem(el)});
+ item.classList.add("open");
+}
 function vmSync(){
  if(!vmAudio||vmIndex<0)return;
  var item=$('[data-vm-item="'+vmIndex+'"]');if(!item)return;
@@ -10813,7 +10822,7 @@ function vmToggle(i){
   vmAudio=new Audio(VM_MEMOS[i].src);vmAudio.preload="auto";
   vmAudio.onended=function(){vmStop();try{vmAudio.currentTime=0}catch(e){}vmSync()};
  }
- $$(".vm-item").forEach(function(el){el.classList.toggle("open",el===item)});
+ vmOpenOnly(item);
  var pr=vmAudio.play();if(pr&&pr.catch)pr.catch(function(){});
  var btn=item.querySelector("[data-vm-play]");
  btn.innerHTML=VM_PAUSE;btn.setAttribute("aria-label","一時停止");
@@ -13222,6 +13231,9 @@ document.addEventListener("click",function(e){
    var nl=t.getAttribute("data-lang")==="ja"?"zh":t.getAttribute("data-lang")==="zh"?"ko":"ja";
    t.setAttribute("data-lang",nl);t.textContent=nl==="ja"?vm.title:nl==="zh"?vm.titleZh:vm.titleKo;return}
  if(t=e.target.closest("[data-vm-text]")){var vp=$('[data-vm-panel="'+t.getAttribute("data-vm-text")+'"]');
+   $$(".vm-text.open").forEach(function(p){if(p!==vp){p.classList.remove("open");
+     var ob=$('[data-vm-text="'+p.getAttribute("data-vm-panel")+'"]');
+     if(ob){ob.classList.remove("on");ob.setAttribute("aria-expanded","false")}}});
    var vopen=vp.classList.toggle("open");t.classList.toggle("on",vopen);t.setAttribute("aria-expanded",vopen?"true":"false");return}
  if(t=e.target.closest("[data-vm-panel]")){var vm2=VM_MEMOS[+t.getAttribute("data-vm-panel")];
    var ko=t.getAttribute("data-lang")!=="ko";t.setAttribute("data-lang",ko?"ko":"zh");
@@ -13230,8 +13242,8 @@ document.addEventListener("click",function(e){
  if(t=e.target.closest("[data-vm-play]")){vmToggle(+t.getAttribute("data-vm-play"));return}
  if(t=e.target.closest("[data-vm-open]")){var vi=+t.getAttribute("data-vm-open"),vitem=$('[data-vm-item="'+vi+'"]');
    var wasOpen=vitem.classList.contains("open");
-   $$(".vm-item").forEach(function(el){el.classList.toggle("open",el===vitem&&!wasOpen)});
-   if(wasOpen&&vmIndex===vi)vmStop();
+   if(wasOpen){vmResetItem(vitem);if(vmIndex===vi)vmStop()}
+   else{vmOpenOnly(vitem);if(vmIndex>=0&&vmIndex!==vi)vmStop()}
    return}
   if(t=e.target.closest("[data-vm-wave]")){var wi=$('[data-vm-item="'+t.getAttribute("data-vm-wave")+'"]');
     var won=wi.classList.toggle("show-wave");t.classList.toggle("on",won);t.setAttribute("aria-pressed",won?"true":"false");return}
@@ -13243,8 +13255,8 @@ document.addEventListener("click",function(e){
     return}
   if(t=e.target.closest(".vm-row")&&!e.target.closest("[data-vm-title],[data-vm-text],[data-page]")){
     var ritem=t.closest(".vm-item"),ri=+ritem.getAttribute("data-vm-item"),rwas=ritem.classList.contains("open");
-    $$(".vm-item").forEach(function(el){el.classList.toggle("open",el===ritem&&!rwas)});
-    if(rwas&&vmIndex===ri)vmStop();
+    if(rwas){vmResetItem(ritem);if(vmIndex===ri)vmStop()}
+    else{vmOpenOnly(ritem);if(vmIndex>=0&&vmIndex!==ri)vmStop()}
     return}
  if(t=e.target.closest("[data-vm-skip]")){if(vmAudio){try{vmAudio.currentTime=Math.max(0,Math.min(VM_MEMOS[vmIndex].dur,vmAudio.currentTime+ +t.getAttribute("data-vm-skip")))}catch(e){}vmSync()}return}
  if(t=e.target.closest("[data-page]")){openPage(pgAppOf(t),t.getAttribute("data-page"));return}
